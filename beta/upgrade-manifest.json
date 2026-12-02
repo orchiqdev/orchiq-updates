@@ -1,0 +1,210 @@
+{
+  "manifest": {
+    "format": "orchiq-upgrade-manifest-v1",
+    "product": "OrchIQ",
+    "version": "0.6.0-beta.1",
+    "channel": "beta",
+    "releasedAt": "2026-12-02T03:48:31.578Z",
+    "upgradeFrom": {
+      "min": "0.5.0-beta.1",
+      "max": "0.6.0-beta.0"
+    },
+    "migrations": [
+      {
+        "id": "0001_roles_and_schemas",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0002_partition_manager",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0003_tenancy_identity",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0004_audit",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0005_health",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0006_reporting_views",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0007_process_engine",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0008_records",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0009_templates",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0010_archive",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0011_connectors",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0012_inbound_email",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0013_user_mobile",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0014_identity_federation",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0015_api_access",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0016_chat",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0017_audit_forwarding",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0018_alerting",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0019_reports",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0020_dashboards",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0021_report_schedules",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0022_audit_views",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0023_bi_access",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0024_metrics_retention",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0025_carryovers",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0026_owner_membership",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0027_backup",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0028_watchdog",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      },
+      {
+        "id": "0029_self_healing",
+        "kind": "expand",
+        "reversible": true,
+        "background": false
+      }
+    ],
+    "binaryRollbackSafe": true,
+    "estimatedDowntimeMinutes": 5,
+    "minSchemaCompat": "0.5.0-beta.1",
+    "files": [
+      {
+        "path": "OrchIQ-0.6.0-beta.1-linux-x64.tar.gz",
+        "sha256": "1a17eec37b7e89c8dbe29aeafa6985e3c1c4f8a42ea139000ebb84edbff85be4",
+        "size": 55129264
+      },
+      {
+        "path": "OrchIQ-0.6.0-beta.1-windows-x64-setup.exe",
+        "sha256": "0cbe380f7ed43fb63cfbe70b21b560accbbd06dccd9d89bf6f117b5a976ae70f",
+        "size": 58547041
+      }
+    ],
+    "sbom": {
+      "path": "sbom.cdx.json",
+      "sha256": "f89dccc3645511ca03cc04ddedf897086c24de351ad0c235ede0100265e7dc5f"
+    }
+  },
+  "keyId": "orchiq-rel-beta-2026",
+  "signature": "4YTIhdlYDcXk6opO/6nnDS/oP0RfqGOpkv+OKkQcj99SRhQYAEmlHLQ96Otr1mKCEGoYd7wLWEH3dQ6LfljRAQ=="
+}
